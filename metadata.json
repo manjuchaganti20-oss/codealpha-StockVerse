@@ -1,0 +1,6 @@
+{
+  "name": "Stock Portfolio Tracker",
+  "description": "Calculate total stock investments from manually defined stock prices and export holdings to TXT or CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
